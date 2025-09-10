@@ -1,0 +1,9 @@
+{
+  "name": "SmartKisan - AI Crop Advisor",
+  "description": "An AI-powered crop advisory platform that transforms how farmers make critical agricultural decisions by providing personalized, scientific, and real-time guidance through an easy-to-use interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
